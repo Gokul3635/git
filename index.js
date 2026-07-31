@@ -1,1 +1,1 @@
-console.log("Git course");
+console.log("Git playlist");
